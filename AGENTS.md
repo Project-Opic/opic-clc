@@ -17,7 +17,7 @@ OPIC CLC（O-CLC）是集群域的可运行能力中心：以规则证据（INV/
 ## 当前状态（2026-12-11 更新）
 
 - ✅ 文档站上线（OINK 主题，GitHub Pages）：https://project-opic.github.io/opic-clc/
-- ✅ 浏览器回归 15/15 通过：`docs/test-reports/2026-12-11-site/report.md`
+- ✅ 浏览器回归 17/17 通过（含卡片点击与全站链接巡检）：`docs/test-reports/2026-12-11-site/report.md`
 - ✅ SDD 流程生效：SPEC 模板、active 队列、Session Log、AGENTS.md 索引
 - ✅ 47 个 `/api/clc/*` 端点、五角色/32 权限种子、交付编排与销毁审批可用
 
