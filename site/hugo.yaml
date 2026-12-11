@@ -1,0 +1,59 @@
+# OINK 站点配置 — OPIC CLC — 集群能力中心
+# 本地预览: cd site && make dev       （使用本地 oink 主题，离线可用）
+# 生产构建: hugo --environment production（主题经 Hugo Module 从 Go Proxy 拉取）
+title: &siteTitle 'OPIC CLC — 集群能力中心'
+baseURL: https://project-opic.github.io/opic-clc/
+defaultContentLanguage: zh
+enableGitInfo: true
+enableRobotsTXT: true
+enableEmoji: true
+timeZone: Asia/Shanghai
+
+languages:
+  zh:
+    label: 简体中文
+    locale: zh-CN
+    weight: 1
+    title: *siteTitle
+    hasCJKLanguage: true
+    params:
+      description: 'OPIC 开放智能算力平台的集群能力中心：集群台账、节点、交付编排、引用与参数、快照回滚、健康探活与销毁审批。'
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    parser:
+      attribute:
+        block: true
+      wrapStandAloneImageWithinParagraph: false
+  highlight:
+    noClasses: false
+
+outputs:
+  home: [HTML, RSS, markdown, LLMS]
+  page: [HTML, markdown]
+  section: [HTML, RSS, print, markdown]
+
+params:
+  offline_search: true
+  copyright:
+    authors: OPIC Platform
+    from_year: 2026
+  footer_center_info: '文档驱动开发 · Document-Driven Development'
+  ui:
+    compare: true
+    preset: paper
+    preset_menu: [paper, slate, ink, terminal]
+    dark_mode: true
+    section_index: cards
+    blog_index: cards
+    sidebar_menu_foldable: true
+    sidebar_icon_policy: groups
+    backlinks: true
+  github_repo: https://github.com/Project-Opic/opic-clc
+  github_branch: main
+
+module:
+  imports:
+    - path: github.com/pgsty/oink

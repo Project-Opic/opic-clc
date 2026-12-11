@@ -1,3 +1,6 @@
+> 📚 **完整工程文档 / Documentation**: <https://project-opic.github.io/opic-clc/>  
+> 文档驱动开发（SDD）：开工先读 [`AGENTS.md`](AGENTS.md)，需求与设计见 [`docs/specs/`](docs/specs/)。
+
 # opic-clc
 
 > 简体中文: [README-zh.md](README-zh.md)
