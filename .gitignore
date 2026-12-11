@@ -19,3 +19,7 @@ __pycache__/
 .vscode/
 frontend/tsconfig.tsbuildinfo
 smoke
+
+# 站点首页数据是源文件，不属于本地运行数据
+!/site/data/
+!/site/data/**

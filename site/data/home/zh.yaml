@@ -1,0 +1,41 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: 'OPIC 集群域 · 能力中心'
+  title_lines:
+    - words: [{ text: '让每一个集群，' }]
+    - words: [{ text: '都保持事实为真。' }]
+  lead: '四步向导建台账、节点占用拦截、交付任务单步下发、快照序号单调、销毁强制审批——规则证据随状态一起落库。'
+  actions:
+    - { label: '阅读文档', url: docs/, icon: fa-solid fa-book, style: primary }
+    - { label: '查看架构决策', url: design/, icon: fa-solid fa-code-branch, style: ghost }
+
+cards:
+  eyebrow: 工程资产
+  title: '集群中心文档与工程资产'
+  columns: 4
+  items:
+    - title: '文档'
+      desc: '定位、快速开始、架构、部署、运维、API 与 FAQ。'
+      icon: fa-solid fa-book-open
+      url: docs/
+    - title: '设计'
+      desc: 'ADR：规则证据、引用双写与销毁审批。'
+      icon: fa-solid fa-code-branch
+      url: design/
+    - title: '贡献'
+      desc: 'SDD 工作流与两层工作记忆规范。'
+      icon: fa-solid fa-people-group
+      url: contribute/
+    - title: '博客'
+      desc: '发布公告与工程动态。'
+      icon: fa-solid fa-pen-nib
+      url: blog/
+
+cta:
+  title: '从集群台账开始，把生命周期管成闭环。'
+  text: '四步向导创建、节点绑定、交付编排、快照回滚、健康探活与销毁审批，全部带规则证据。'
+  label: '快速开始'
+  url: docs/quickstart/
+  style: primary
