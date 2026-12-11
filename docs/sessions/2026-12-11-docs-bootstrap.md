@@ -27,7 +27,12 @@
 
 - 线上站点：https://project-opic.github.io/opic-clc/
 - 回归报告：`docs/test-reports/2026-12-11-site/report.md`
-- CI：`.github/workflows/github-pages.yaml`
+- CI：`.github/workflows/github-pages.yaml`（[运行记录](https://github.com/Project-Opic/opic-clc/actions/runs/48727621968)）
+
+## 验收结果
+
+- Playwright + Chromium 浏览器回归：**15/15 通过**，报告与逐步截图见 `docs/test-reports/2026-12-11-site/report.md`。
+- GitHub Pages 部署：[Deploy to GitHub Pages](https://github.com/Project-Opic/opic-clc/actions/runs/48727621968)（success）。
 
 ## 下一步
 
